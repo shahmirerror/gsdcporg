@@ -11,25 +11,27 @@
 
 ## 🔍 Project Overview
 
-**GSDCP.org** is the official website of the **German Shepherd Dog Club of Pakistan**, built to serve breeders, enthusiasts, and club officials. It facilitates a complete digital transformation for the club’s pedigree management, event operations, and member services.
+**GSDCP.org** is the official website of the **German Shepherd Dog Club of Pakistan**, built to support a nationwide community of breeders, owners, judges, and dog lovers. The platform brings pedigree management, event handling, and club operations into one centralized digital ecosystem.
 
-### ✨ Key Features
+---
 
-- 🐶 **Pedigree Explorer**: Search and view detailed dog ancestries.
-- 📆 **Event System**: See upcoming shows and browse past results.
-- 📝 **Online Registration**: For dogs, litters, kennels, and memberships.
-- 🏅 **Award History**: Explore show placements and judge remarks.
-- 👥 **Member Dashboards**: Personalized access for owners and breeders.
+## ✨ Key Features
+
+- 🐶 **Pedigree Explorer** – Trace lineage and ancestry of registered dogs
+- 📆 **Event Management** – View upcoming shows and detailed results
+- 📝 **Online Registrations** – Submit forms for dogs, litters, kennels, and club memberships
+- 🏅 **Show Archive** – Explore award histories and placements
+- 👥 **Member Portals** – Personalized dashboards for breeders and club officials
 
 ---
 
 ## 🛠️ Tech Stack
 
 - **Laravel 10** – Backend framework
-- **Jetstream + Livewire** – Frontend & Authentication
+- **Jetstream + Livewire** – SPA-like frontend experience
 - **MySQL** – Relational database
-- **Fortify** – Secure custom auth system
-- **Blade** – Templating engine for UI rendering
+- **Fortify** – Secure authentication
+- **Blade** – Server-side templating engine
 
 ---
 
@@ -39,11 +41,11 @@
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 Authors
 
-Developed by [Shahmir Sindhu](https://github.com/shahmirsindhu)  
-*Full Stack Developer | Laravel, Vue, React, Next.js*
+- **[Shahmir Sindhu](https://github.com/shahmirsindhu)** – Full Stack Developer  
+- **[Inspedium Corp.](https://inspedium.com)** – Development Partner & Hosting Provider
 
 ---
 
-> 📌 _This repository is for showcase purposes only and is not intended for public cloning or contributions._
+> 📌 _This repository is for portfolio and showcase purposes only. The source code is private and not available for cloning or open contributions._
